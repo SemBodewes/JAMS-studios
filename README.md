@@ -20,15 +20,15 @@ In onze game **Cellular Legends** verweven we lesstof uit de biologie met echte 
 
 ---
 
-## 🚀 Multiplayer starten via Render (Instructies)
+## 🚀 Game starten & Samen spelen (Multiplayer)
 
-Voor de **Squad Multiplayer** is een actieve backend-server nodig om beurten te synchroniseren en lobby's te maken. Omdat we de gratis versie van Render gebruiken, kan de server in slaapstand staan. Volg dit stappenplan:
+Voor de **Squad Multiplayer** draait er een server op de achtergrond. Omdat we de gratis versie van Render gebruiken, kan deze server in slaapstand staan. Zodra de host de link opent, wordt de server automatisch wakker. **Let op:** hierdoor kan het de allereerste keer 30 tot 60 seconden duren voordat de game laadt.
 
-1. **Ga naar Render:** Open [Render](https://dashboard.render.com/) en log in.
-2. **Open de webservice:** Klik op de webservice van **Cellular Legends** (gekoppeld aan de repository van `@Michael-fioretti`).
-3. **Controleer de serverstatus:** Wacht tot de status op **Live** staat (dit duurt 30-60 sec als hij in slaapstand stond).
-4. **Start de game:** Klik op de `.onrender.com`-URL (`https://cellular-legends.onrender.com/`).
-5. **Speel samen:** Klik in-game op **Maak een squad** en deel de invite-link met max. 3 andere spelers.
+**Hoe speel je samen?**
+1. **Host een game:** Eén speler (de host) gaat naar [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) en klikt op **Maak een squad**.
+2. **Deel de invite-link:** De host kopieert de gegenereerde **invite-link** en stuurt deze door naar de rest van het team (max. 3 andere spelers). *(Let op: gebruik direct de link om mee te doen; losse lobby-codes werken op dit moment niet).*
+3. **Join de squad:** De andere spelers openen de invite-link in hun browser, vullen hun naam in en klikken op **Deelnemen**.
+4. **Kies je klasse:** Zorg dat iedere speler een unieke rol kiest voordat de host het gevecht in de cel start!
 
 ---
 
@@ -41,6 +41,15 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | **Het Enzym** | Mage | 90 | 120 | Katalyseert reacties. Zeer hoge schade en sterke AOE-spells. |
 | **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. Genereert ATP en healt teamleden. |
 | **Het Chromosoom** | DPS | 100 | 100 | Drager van DNA. Krachtige basisaanvallen en hoge schade. |
+
+---
+
+## 🎮 Spelmechanieken
+* **Solo & Squad Multiplayer (1–4 spelers):** Speel alleen of met vrienden.
+* **24 Stages & Boss-gevechten:** Vecht je door 24 stages in de cel.
+* **d20 Initiative & Turn-based:** Bij de start gooit iedereen een d20 voor de beurtvolgorde.
+* **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Fout antwoord? Dat kost je actie.
+* **Crafting & Routes:** Kies je route, verzamel drops en craft armor via je *Stofwisseling Inventaris*.
 
 ---
 
