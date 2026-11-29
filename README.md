@@ -76,4 +76,4 @@ Het project is verdeeld over twee repositories om de documentatie en live game-s
 * `README.md` (Verantwoordelijkheid: Manager) - Projectoverzicht en teaminformatie.
 * `index.html` (Verantwoordelijkheid: Chef Marketing) - De live website/landingspagina.
 * `app.js` (Verantwoordelijkheid: Chef Product) - De interactieve JavaScript-functies.
-* `tests.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
+* `test.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
