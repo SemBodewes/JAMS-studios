@@ -3,60 +3,48 @@
 > **Kies je klasse, red de cel en leer terwijl je speelt.**  
 > Een browsergebaseerde co-op RPG (1–4 spelers) waarin je complexe biologische processen op celniveau ontdekt en speelt.
 
-🚀 **Start multiplayer via Render:** [Open Render Dashboard](https://dashboard.render.com/) *(volg het stappenplan hieronder om de server te starten en de game te openen)*  
-🌐 **Bezoek onze studiowebsite:** [JAMS Studio](https://sembodewes.github.io/JAMS-studios/)
+### 🔗 Belangrijke Links
+* 🎮 **Speel direct in je browser:** [Cellular Legends via Render](https://cellular-legends.onrender.com/) *(Zie stappenplan hieronder)*
+* 🌐 **Onze studiowebsite:** [JAMS Studio Website](https://sembodewes.github.io/JAMS-studios/)
+* 📁 **Game Repository (Code):** [Michael-fioretti/cellular-legends](https://github.com/Michael-fioretti/cellular-legends)
 
 ---
 
 ## 📋 Over het project
-**JAMS Studio** is ontstaan vanuit het idee dat leren niet saai hoeft te zijn. Wij creëren interactieve en educatieve ervaringen waarmee spelers spelenderwijs de wetenschap ontdekken en duiken in werelden die je normaal nooit met het blote oog zou kunnen zien. 
+**JAMS Studio** is ontstaan vanuit het idee dat leren niet saai hoeft te zijn. Wij creëren interactieve en educatieve ervaringen waarmee spelers spelenderwijs de wetenschap ontdekken. 
 
-In onze game **Cellular Legends** verweven we lesstof uit de biologie met echte RPG-mechanieken zoals co-op, unieke klassen, d20-gevechten en crafting. Zo maken we complexe processen op celniveau tastbaar en leuk om samen met tot wel 4 spelers te ontdekken — direct in je browser, zonder downloads of installaties.
+In onze game **Cellular Legends** verweven we lesstof uit de biologie met echte RPG-mechanieken zoals co-op, unieke klassen, d20-gevechten en crafting. Zo maken we complexe processen op celniveau tastbaar en leuk om samen met tot wel 4 spelers te ontdekken.
 
-In deze **JAMS-Studios** repository beheren we de documentatie, planning en GitHub Issues centraal voor het hele team. De broncode van de game zelf staat in de repository van Michael (`@Michael-fioretti`), vanwaaruit ook de koppeling met Render draait.
+### 💰 Verdienmodel
+*(Dit onderdeel wordt momenteel binnen het team besproken en zal in een latere update worden toegevoegd, als antwoord op de onderzoeksvraag "Hoe verdien je geld met informatica?").*
 
 ---
 
-## 🚀 Multiplayer starten via Render
+## 🚀 Multiplayer starten via Render (Instructies)
 
-### Waarom moet je via Render naar de game?
-* **Backend-server nodig voor multiplayer:** Een gewone, statische webpagina (zoals GitHub Pages) laadt alleen de voorkant (*frontend*) van het spel. Solo spelen werkt dan wel, maar er draait geen server op de achtergrond.
-* **Live synchronisatie:** Voor **Squad Multiplayer** is een actieve server (met WebSocket-verbinding) nodig om lobby's aan te maken, invite-links te koppelen en gevechtsbeurten tussen spelers live te synchroniseren. **Render** host deze server.
+Voor de **Squad Multiplayer** is een actieve backend-server nodig om beurten te synchroniseren en lobby's te maken. Omdat we de gratis versie van Render gebruiken, kan de server in slaapstand staan. Volg dit stappenplan:
 
-### Stappenplan: Zo kom je via Render in de game
-1. **Ga naar Render:** Open [Render](https://dashboard.render.com/) en log in op het dashboard.
-2. **Open de webservice:** Klik in het overzicht op de webservice van **Cellular Legends** (gekoppeld aan de repository van `@Michael-fioretti`).
-3. **Controleer de serverstatus:** Kijk of de status bovenaan op **Live** staat. Stond de server in slaapstand? Wacht dan **30 tot 60 seconden** totdat Render de server weer volledig heeft opgestart.
-4. **Start de game vanuit Render:** Klik bovenaan de servicepagina op de `.onrender.com`-URL (`https://cellular-legends.onrender.com/`) om de game met actieve multiplayer-server te openen.
-5. **Maak een squad aan:** Klik in het startscherm van de game op **Maak een squad**, kopieer de invite-link en stuur deze door naar je teamgenoten (maximaal 4 spelers).
+1. **Ga naar Render:** Open [Render](https://dashboard.render.com/) en log in.
+2. **Open de webservice:** Klik op de webservice van **Cellular Legends** (gekoppeld aan de repository van `@Michael-fioretti`).
+3. **Controleer de serverstatus:** Wacht tot de status op **Live** staat (dit duurt 30-60 sec als hij in slaapstand stond).
+4. **Start de game:** Klik op de `.onrender.com`-URL (`https://cellular-legends.onrender.com/`).
+5. **Speel samen:** Klik in-game op **Maak een squad** en deel de invite-link met max. 3 andere spelers.
 
 ---
 
 ## 🧬 De 4 Cel-Klassen
 In **Cellular Legends** kiest elke speler een unieke biologische rol. In een multiplayer-squad mag elke klasse maar één keer gekozen worden:
 
-| Klasse | Rol | Celvitaalheid (HP) | ATP (Mana) | Specialiteit & Biologische Functie |
+| Klasse | Rol | Celvitaalheid | ATP (Mana) | Specialiteit & Functie |
 | :--- | :--- | :---: | :---: | :--- |
-| **De Macrofaag** | Tank | 160 | 80 | *Vitaliteit + Kracht.* Verdedigende witte bloedcel met hoge HP en sterke fysiologische immuniteit. Trekt aanvallen naar zich toe en vangt minder schade op. |
-| **Het Enzym** | Mage | 90 | 120 | *Katalyse + Energie.* Katalyseert reacties duizenden malen sneller. Zeer hoge schade en sterke AOE-spells, maar gevoelig voor pH en temperatuur. |
-| **Het Ribosoom** | Healer | 110 | 140 | *Katalyse + Energie.* De eiwitfabriek van de cel. Synthetiseert herstel-eiwitten, genereert extra ATP en herstelt teamleden met gerichte en team-heals. |
-| **Het Chromosoom** | DPS / Aanvaller | 100 | 100 | *Kracht + Vitaliteit.* Drager van het DNA. Gebruikt crossing-over en reductiedeling voor krachtige basisaanvallen, focus en hoge schade. |
-
----
-
-## 🎮 Spelmechanieken & Kenmerken
-* **Solo & Squad Multiplayer (1–4 spelers):** Speel de campagne alleen op je eigen tempo of maak een squad aan en nodig tot 3 vrienden uit via een invite-link.
-* **24 Stages & Boss-gevechten:** Vecht je een weg door 24 stages. Vóór elke boss versla je vijf kleinere groepen vijanden (geschaald op de grootte van je party).
-* **Turn-based Combat & d20 Initiative:** Bij de start van elk gevecht gooit iedere speler en vijand een d20 om de beurtvolgorde te bepalen.
-* **Biologie-vragen & Kennis Codex:** Aanvallen worden versterkt door biologievragen te beantwoorden (o.a. over cellen, membraantransport, enzymen en celdeling). Spelers kiezen hun eigen vragenniveau (*Makkelijk, Gemiddeld, Moeilijk, Gemengd* of *Oefentoets*), krijgen direct uitleg na een vraag en kunnen altijd de ingebouwde **Biologie Kennis Codex** raadplegen.
-* **Routes, Events & Crafting:** Na elk gevecht stemt het team op één van drie route-stops (herstel, materialen, onderzoek of extra gevechten). Verzamel drops en munten, koop items in de *Market* en craft *armor*, een *focus* en een *energie-item* (in 3 tiers) via je *Stofwisseling Inventaris*.
-* **ATP-bron (Long Rest) & Level-ups:** Herstel 25% HP en ATP na elk gevecht, verdeel *attribute points* (*Vitaliteit, Kracht, Katalyse, Energie*) en ontgrendel nieuwe bio-spells op level 2, 3 en 5.
+| **De Macrofaag** | Tank | 160 | 80 | Witte bloedcel. Trekt aanvallen aan en vangt minder schade op. |
+| **Het Enzym** | Mage | 90 | 120 | Katalyseert reacties. Zeer hoge schade en sterke AOE-spells. |
+| **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. Genereert ATP en healt teamleden. |
+| **Het Chromosoom** | DPS | 100 | 100 | Drager van DNA. Krachtige basisaanvallen en hoge schade. |
 
 ---
 
 ## 👥 Het Team — J.A.M.S.
-De naam **JAMS Studio** staat voor de voorletters van de vier oprichters (**J**urre, **A**dam, **M**ichael en **S**em):
-
 | Naam                   | Rol            | GitHub-gebruikersnaam |
 | :--------------------- | :------------- | :-------------------- |
 | Sem Bodewes            | Manager        | @SemBodewes           |
@@ -64,16 +52,19 @@ De naam **JAMS Studio** staat voor de voorletters van de vier oprichters (**J**u
 | Jurre Stoop            | Chef Product   | @Ukkepuk20000         |
 | Michael van der Leeden | Chef Kwaliteit | @Michael-fioretti     |
 
-### Verantwoordelijkheden per rol
-* **Manager (@SemBodewes):** Planning bewaken, taken verdelen, GitHub-issues bijhouden en mijlpalen inleveren.
-* **Chef Marketing (@Kaksoie):** Huisstijl, teksten, studiowebsite, doelgroep en het voorbereiden van de eindpresentatie.
-* **Chef Product (@Ukkepuk20000):** Ontwerpen en bouwen van de game, RPG-mechanieken en stages.
-* **Chef Kwaliteit (@Michael-fioretti):** Opstellen van kwaliteitseisen, playtesten van de game, beheren van de game-repository en uitvoeren van de eindcontrole.
+### Verantwoordelijkheden
+* **Manager (@SemBodewes):** Planning bewaken, project-repo beheren, GitHub-issues bijhouden en mijlpalen inleveren.
+* **Chef Marketing (@Kaksoie):** Ontwikkelen van `index.html`, huisstijl, doelgroep en eindpresentatie.
+* **Chef Product (@Ukkepuk20000):** Programmeren van functionaliteiten (`app.js`), ontwerpen van game-mechanieken en stages.
+* **Chef Kwaliteit (@Michael-fioretti):** Schrijven van testen (`tests.js`), playtesten van de game en beheer van de Render-game-repository.
 
 ---
 
-## 🛠️ Werkwijze & Repository
-Deze **JAMS-Studios** repository dient als centrale plek voor projectbeheer en documentatie, terwijl de broncode van **Cellular Legends** in de repository van `@Michael-fioretti` staat. We houden onze voortgang bij via **GitHub Issues** (te vinden onder het tabblad *Issues* bovenaan deze pagina):
-1. Elke rol heeft een eigen issue met een checklist van taken.
-2. Zodra een taak is afgerond, wordt deze afgevinkt in de bijbehorende issue.
-3. Nieuwe updates en code van de game worden vanuit Michael's repository beheerd en via Render gedeployed.
+## 🛠️ Bestandsstructuur & Werkwijze
+Het project is verdeeld over twee repositories om de documentatie en live game-servers overzichtelijk te scheiden. Wij houden onze taken bij via **GitHub Issues** in deze hoofd-repo. 
+
+**Belangrijke bestanden voor de SE-opdracht in deze repository:**
+* `README.md` (Verantwoordelijkheid: Manager) - Projectoverzicht en teaminformatie.
+* `index.html` (Verantwoordelijkheid: Chef Marketing) - De live website/landingspagina.
+* `app.js` (Verantwoordelijkheid: Chef Product) - De interactieve JavaScript-functies.
+* `tests.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
