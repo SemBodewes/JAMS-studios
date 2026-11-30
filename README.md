@@ -52,4 +52,41 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 * **24 Stages & Boss-gevechten:** Vecht je door 24 stages in de cel.
 * **d20 Initiative & Turn-based:** Bij de start gooit iedereen een d20 voor de beurtvolgorde.
 * **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Fout antwoord? Dat kost je actie.
-* **Crafting & Routes:** Kies je
+* **Crafting & Routes:** Kies je route, verzamel drops en craft armor via je *Stofwisseling Inventaris*.
+
+---
+
+## 👥 Het Team — J.A.M.S.
+
+| Naam                   | Rol            | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
+| :--------------------- | :------------- | :-------------------- | :--------------------------- |
+| Sem Bodewes            | Manager        | @SemBodewes           | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
+| Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
+| Jurre Stoop            | Chef Product   | @Ukkepuk20000         | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke) & `app.js` |
+| Michael van der Leeden | Chef Kwaliteit | @Michael-fioretti     | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke), `tests.js` & Render-repo |
+
+---
+
+## 📅 SE 2 Planning & Huidige Status
+
+> 📍 **Huidige stap:** We zitten momenteel in **Fase 1: Kies en ontwerp** *(deadline: 1 december)*[cite: 1].  
+> * **Actieve issues:** **A (Knelpunt)** door Manager (`@SemBodewes`) en **D (Klantvraag en ontwerp)** door Marketing (`@Kaksoie`, faseverantwoordelijke)[cite: 1].  
+> * **Nog op te pakken in deze fase:** **B (Functieontwerp)** door Product en **C (Testplan)** door Kwaliteit.
+
+| Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Ukkepuk20000) | Kwaliteit (@Michael-fioretti) | Marketing (@Kaksoie) |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- |
+| **1. Kies en ontwerp** | 🟡 **Bezig** | **1 december** | 🔄 A: Knelpunt | ⏳ B: Functieontwerp | ⏳ C: Testplan | 🔄 **D: Klantvraag & ontwerp** *(faseverantw.)* |
+| **2. Bouw en test** | ⚪ Gepland | **4 december** | **E: Integratie** *(faseverantw.)* | F: Eerste versie | H: Eerste tests | G: Klantproef |
+| **3. Leg het werk vast** | ⚪ Gepland | **9 december (16:00)** | L: Eindcontrole | **I: Verbetering** *(faseverantw.)* | K: Hertests | J: Klantwaarde |
+| **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
+
+---
+
+## 🛠️ Bestandsstructuur & Werkwijze
+Het project is verdeeld over twee repositories om de documentatie/website en de live game-servers overzichtelijk te scheiden. Alle voortgang, issues en fase-opdrachten worden bijgehouden via **GitHub Issues** in deze hoofd-repository.
+
+**Belangrijke bestanden in deze repository:**
+* `README.md` *(Manager)* — Projectoverzicht, speluitleg, verdienmodel en SE 2 planning.
+* `index.html` *(Chef Marketing)* — De live studiowebsite en landingspagina.
+* `app.js` *(Chef Product)* — De interactieve JavaScript-functionaliteiten.
+* `tests.js` *(Chef Kwaliteit)* — Testscripts en kwaliteitscontroles.
