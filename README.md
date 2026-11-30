@@ -16,7 +16,10 @@
 In onze game **Cellular Legends** verweven we lesstof uit de biologie met echte RPG-mechanieken zoals co-op, unieke klassen, d20-gevechten en crafting. Zo maken we complexe processen op celniveau tastbaar en leuk om samen met tot wel 4 spelers te ontdekken.
 
 ### 💰 Verdienmodel
-*(Dit onderdeel wordt momenteel binnen het team besproken en zal in een latere update worden toegevoegd, als antwoord op de onderzoeksvraag "Hoe verdien je geld met informatica?").*
+Om de onderzoeksvraag *"Hoe verdien je geld met informatica?"* te beantwoorden, kiest JAMS Studio voor een **advertentiemodel (reclames)**:
+* **Gratis toegankelijk voor iedereen:** Door inkomsten te halen uit advertenties blijft *Cellular Legends* helemaal gratis te spelen voor leerlingen en docenten.
+* **In-game & website-reclames:** We genereren inkomsten via advertentiebanners op de studiowebsite en korte reclames op natuurlijke rustmomenten in de game (zoals na het voltooien van een stage of bij de ATP-bron), zonder dat dit het gevecht onderbreekt.
+* **Educatieve sponsoring:** Daarnaast kunnen educatieve uitgeverijen of studieplatforms tegen betaling hun leermateriaal promoten binnen onze omgeving.
 
 ---
 
@@ -76,4 +79,4 @@ Het project is verdeeld over twee repositories om de documentatie en live game-s
 * `README.md` (Verantwoordelijkheid: Manager) - Projectoverzicht en teaminformatie.
 * `index.html` (Verantwoordelijkheid: Chef Marketing) - De live website/landingspagina.
 * `app.js` (Verantwoordelijkheid: Chef Product) - De interactieve JavaScript-functies.
-* `test.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
+* `tests.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
