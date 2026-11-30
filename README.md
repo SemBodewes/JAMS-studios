@@ -52,31 +52,4 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 * **24 Stages & Boss-gevechten:** Vecht je door 24 stages in de cel.
 * **d20 Initiative & Turn-based:** Bij de start gooit iedereen een d20 voor de beurtvolgorde.
 * **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Fout antwoord? Dat kost je actie.
-* **Crafting & Routes:** Kies je route, verzamel drops en craft armor via je *Stofwisseling Inventaris*.
-
----
-
-## 👥 Het Team — J.A.M.S.
-| Naam                   | Rol            | GitHub-gebruikersnaam |
-| :--------------------- | :------------- | :-------------------- |
-| Sem Bodewes            | Manager        | @SemBodewes           |
-| Adam Mul               | Chef Marketing | @Kaksoie              |
-| Jurre Stoop            | Chef Product   | @Ukkepuk20000         |
-| Michael van der Leeden | Chef Kwaliteit | @Michael-fioretti     |
-
-### Verantwoordelijkheden
-* **Manager (@SemBodewes):** Planning bewaken, project-repo beheren, GitHub-issues bijhouden en mijlpalen inleveren.
-* **Chef Marketing (@Kaksoie):** Ontwikkelen van `index.html`, huisstijl, doelgroep en eindpresentatie.
-* **Chef Product (@Ukkepuk20000):** Programmeren van functionaliteiten (`app.js`), ontwerpen van game-mechanieken en stages.
-* **Chef Kwaliteit (@Michael-fioretti):** Schrijven van testen (`tests.js`), playtesten van de game en beheer van de Render-game-repository.
-
----
-
-## 🛠️ Bestandsstructuur & Werkwijze
-Het project is verdeeld over twee repositories om de documentatie en live game-servers overzichtelijk te scheiden. Wij houden onze taken bij via **GitHub Issues** in deze hoofd-repo. 
-
-**Belangrijke bestanden voor de SE-opdracht in deze repository:**
-* `README.md` (Verantwoordelijkheid: Manager) - Projectoverzicht en teaminformatie.
-* `index.html` (Verantwoordelijkheid: Chef Marketing) - De live website/landingspagina.
-* `app.js` (Verantwoordelijkheid: Chef Product) - De interactieve JavaScript-functies.
-* `tests.js` (Verantwoordelijkheid: Chef Kwaliteit) - Testscripts voor kwaliteitscontrole.
+* **Crafting & Routes:** Kies je
