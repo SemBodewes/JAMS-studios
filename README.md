@@ -62,20 +62,21 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | :--------------------- | :------------- | :-------------------- | :--------------------------- |
 | Sem Bodewes            | Manager        | @SemBodewes           | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
 | Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
-| Jurre Stoop            | Chef Product   | @Ukkepuk20000         | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke) & `app.js` |
-| Michael van der Leeden | Chef Kwaliteit | @Michael-fioretti     | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke), `tests.js` & Render-repo |
+| Michael van der Leeden | Chef Product   | @Michael-fioretti     | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
+| Jurre Stoop            | Chef Kwaliteit | @Ukkepuk20000         | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
 
 ---
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** We zitten momenteel in **Fase 1: Kies en ontwerp** *(deadline: 1 december)*[cite: 1].  
-> * **Actieve issues:** **A (Knelpunt)** door Manager (`@SemBodewes`) en **D (Klantvraag en ontwerp)** door Marketing (`@Kaksoie`, faseverantwoordelijke)[cite: 1].  
-> * **Nog op te pakken in deze fase:** **B (Functieontwerp)** door Product en **C (Testplan)** door Kwaliteit.
+> 📍 **Huidige stap:** We zitten momenteel in **Fase 1: Kies en ontwerp** *(deadline: 1 december)*.  
+> * **Afgerond:** ✅ **D (Klantvraag en ontwerp)** door Marketing (`@Kaksoie`, faseverantwoordelijke).  
+> * **Actieve issues:** 🔄 **A (Knelpunt)** door Manager (`@SemBodewes`) en 🔄 **B (Functieontwerp)** door Product (`@Michael-fioretti`).  
+> * **Nog op te pakken in deze fase:** ⏳ **C (Testplan)** door Kwaliteit (`@Ukkepuk20000`).
 
-| Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Ukkepuk20000) | Kwaliteit (@Michael-fioretti) | Marketing (@Kaksoie) |
+| Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1. Kies en ontwerp** | 🟡 **Bezig** | **1 december** | 🔄 A: Knelpunt | ⏳ B: Functieontwerp | ⏳ C: Testplan | 🔄 **D: Klantvraag & ontwerp** *(faseverantw.)* |
+| **1. Kies en ontwerp** | 🟡 **Bezig** | **1 december** | 🔄 A: Knelpunt | 🔄 B: Functieontwerp | ⏳ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
 | **2. Bouw en test** | ⚪ Gepland | **4 december** | **E: Integratie** *(faseverantw.)* | F: Eerste versie | H: Eerste tests | G: Klantproef |
 | **3. Leg het werk vast** | ⚪ Gepland | **9 december (16:00)** | L: Eindcontrole | **I: Verbetering** *(faseverantw.)* | K: Hertests | J: Klantwaarde |
 | **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
@@ -86,7 +87,33 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 Het project is verdeeld over twee repositories om de documentatie/website en de live game-servers overzichtelijk te scheiden. Alle voortgang, issues en fase-opdrachten worden bijgehouden via **GitHub Issues** in deze hoofd-repository.
 
 **Belangrijke bestanden in deze repository:**
-* `README.md` *(Manager)* — Projectoverzicht, speluitleg, verdienmodel en SE 2 planning.
-* `index.html` *(Chef Marketing)* — De live studiowebsite en landingspagina.
-* `app.js` *(Chef Product)* — De interactieve JavaScript-functionaliteiten.
-* `tests.js` *(Chef Kwaliteit)* — Testscripts en kwaliteitscontroles.
+* `README.md` *(Manager — `@SemBodewes`)* — Projectoverzicht, klantwens, speluitleg, verdienmodel en SE 2 planning.
+* `index.html` *(Chef Marketing — `@Kaksoie`)* — De live studiowebsite en landingspagina.
+* `app.js` *(Chef Product — `@Michael-fioretti`)* — De interactieve JavaScript-functionaliteiten.
+* `tests.js` *(Chef Kwaliteit — `@Ukkepuk20000`)* — Testscripts en kwaliteitscontroles.
+
+---
+
+# Cellular Legends
+
+## Klantwens
+*(Afgerond in Issue D door Chef Marketing `@Kaksoie` — vul hier de gekozen klant in en wat deze met het product wil kunnen doen, bijv. leerlingen spelenderwijs biologie laten oefenen in de klas).*
+
+## Hoofdissues
+
+- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
+- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-E) (Nog geen issue)
+- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-I) (Nog geen issue)
+- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-M) (Nog geen issue)
+
+## Zo gebruik je het
+1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(de allereerste keer laden kan 30–60 seconden duren omdat de gratis Render-server dan opstart)*.
+2. **Solo of Multiplayer:** Kies in het startscherm om alleen te spelen, of klik op **Maak een squad** om een multiplayer-lobby aan te maken.
+3. **Nodig teamgenoten uit:** Kopieer de gegenereerde **invite-link** en stuur deze naar maximaal 3 andere spelers *(losse lobby-codes werken op dit moment niet, gebruik direct de link)*.
+4. **Kies je cel-klasse & speel:** Iedere speler kiest een unieke biologische klasse (Macrofaag, Enzym, Ribosoom of Chromosoom). Start het gevecht, gooi een d20 voor de beurtvolgorde en beantwoord biologievragen om je aanvallen te versterken.
+
+## Code en demo
+- [Broncode (Project, Website & Issues)](https://github.com/SemBodewes/JAMS-studios)
+- [Broncode (Game Backend & Server)](https://github.com/Michael-fioretti/cellular-legends)
+- [Open de demo (Live Game via Render)](https://cellular-legends.onrender.com/)
+- [Open de studiowebsite (GitHub Pages)](https://sembodewes.github.io/JAMS-studios/)
