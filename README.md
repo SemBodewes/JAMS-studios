@@ -100,11 +100,10 @@ Het project is verdeeld over twee repositories om de documentatie/website en de 
 *(Afgerond in Issue D door Chef Marketing `@Kaksoie` — vul hier de gekozen klant in en wat deze met het product wil kunnen doen, bijv. leerlingen spelenderwijs biologie laten oefenen in de klas).*
 
 ## Hoofdissues
-*(Vervang `NUMMER-X` door het echte issue-nummer zodra de issues in GitHub staan)*
-- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-D)
-- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-E)
-- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-I)
-- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-M)
+- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
+- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9)
+- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-I) *(Link volgt nog)*
+- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-M) *(Link volgt nog)*
 
 ## Zo gebruik je het
 1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(de allereerste keer laden kan 30–60 seconden duren omdat de gratis Render-server dan opstart)*.
