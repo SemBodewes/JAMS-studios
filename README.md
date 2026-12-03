@@ -69,16 +69,16 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** We zitten in de afrondende fase van **Fase 2 (Bouw en test)** *(deadline: 4 december)*.  
-> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**), ✅ **E (Integratie)** door Manager (`@SemBodewes`, faseverantwoordelijke Fase 2) en ✅ **F (Eerste versie)** door Product (`@Michael-fioretti`).  
-> * **Actieve issues:** 🔄 **G (Klantproef)** door Marketing (`@Kaksoie`) en 🔄 **H (Eerste tests)** door Kwaliteit (`@Ukkepuk20000`).  
-> * **Hierna op te pakken (Fase 3):** ⏳ **I (Verbetering)**, ⏳ **J (Klantwaarde)**, ⏳ **K (Hertests)** en ⏳ **L (Eindcontrole)**.
+> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & start **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.  
+> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**) en uit Fase 2: ✅ **E (Integratie)**, ✅ **F (Eerste versie)** en ✅ **H (Eerste tests)**.  
+> * **Actieve issues:** 🔄 **G (Klantproef)** door Marketing (`@Kaksoie`) en 🔄 **I (Verbetering)** door Product (`@Michael-fioretti`, faseverantwoordelijke Fase 3 & hoofdissue).  
+> * **Hierna op te pakken in Fase 3:** ⏳ **J (Klantwaarde)**, ⏳ **K (Hertests)** en ⏳ **L (Eindcontrole)**.
 
 | Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
-| **2. Bouw en test** | 🟡 **Bezig** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | 🔄 H: Eerste tests | 🔄 G: Klantproef |
-| **3. Leg het werk vast** | ⚪ Gepland | **9 december (16:00)** | L: Eindcontrole | **I: Verbetering** *(faseverantw.)* | K: Hertests | J: Klantwaarde |
+| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Klantproef |
+| **3. Leg het werk vast** | 🟡 **Gestart** | **9 december (16:00)** | ⏳ L: Eindcontrole | 🔄 **I: Verbetering** *(faseverantw.)* | ⏳ K: Hertests | ⏳ J: Klantwaarde |
 | **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
 
 ---
@@ -102,7 +102,7 @@ Het project is verdeeld over twee repositories om de documentatie/website en de 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
 - [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9)
-- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-I) *(Link volgt nog)*
+- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11)
 - [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-M) *(Link volgt nog)*
 
 ## Zo gebruik je het
