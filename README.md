@@ -69,15 +69,15 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** **Fase 1 (Kies en ontwerp)** is volledig afgerond! We werken nu aan **Fase 2 (Bouw en test)** *(deadline: 4 december)*.  
-> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**) en ✅ **E (Integratie)** door Manager (`@SemBodewes`, faseverantwoordelijke Fase 2).  
-> * **Actief issue:** 🔄 **F (Eerste versie)** door Product (`@Michael-fioretti`).  
-> * **Hierna op te pakken in Fase 2:** ⏳ **G (Klantproef)** door Marketing (`@Kaksoie`) en ⏳ **H (Eerste tests)** door Kwaliteit (`@Ukkepuk20000`).
+> 📍 **Huidige stap:** We zitten in de afrondende fase van **Fase 2 (Bouw en test)** *(deadline: 4 december)*.  
+> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**), ✅ **E (Integratie)** door Manager (`@SemBodewes`, faseverantwoordelijke Fase 2) en ✅ **F (Eerste versie)** door Product (`@Michael-fioretti`).  
+> * **Actieve issues:** 🔄 **G (Klantproef)** door Marketing (`@Kaksoie`) en 🔄 **H (Eerste tests)** door Kwaliteit (`@Ukkepuk20000`).  
+> * **Hierna op te pakken (Fase 3):** ⏳ **I (Verbetering)**, ⏳ **J (Klantwaarde)**, ⏳ **K (Hertests)** en ⏳ **L (Eindcontrole)**.
 
 | Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
-| **2. Bouw en test** | 🟡 **Bezig** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | 🔄 F: Eerste versie | ⏳ H: Eerste tests | ⏳ G: Klantproef |
+| **2. Bouw en test** | 🟡 **Bezig** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | 🔄 H: Eerste tests | 🔄 G: Klantproef |
 | **3. Leg het werk vast** | ⚪ Gepland | **9 december (16:00)** | L: Eindcontrole | **I: Verbetering** *(faseverantw.)* | K: Hertests | J: Klantwaarde |
 | **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
 
