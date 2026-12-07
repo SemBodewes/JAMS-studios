@@ -45,13 +45,15 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. In de game ondersteunt deze klasse het team met healing en ATP-aanvulling. |
 | **Het Chromosoom** | DPS | 100 | 100 | Drager van DNA. Krachtige basisaanvallen en hoge schade. |
 
+**Biologische nuance:** deze vier namen zijn in de game gekozen als RPG-klassen, maar zijn biologisch niet vier gelijksoortige onderdelen van een cel. Een macrofaag is een celtype, een enzym is een biologische katalysator (meestal een eiwit), een ribosoom is een celstructuur die eiwitten maakt en een chromosoom is DNA met bijbehorende eiwitten. De game gebruikt ze als verschillende speelrollen, niet als een letterlijke biologische indeling.
+
 ---
 
 ## 🎮 Spelmechanieken
 * **Solo & Squad Multiplayer (1–4 spelers):** Speel alleen of met vrienden.
 * **24 Stages & Boss-gevechten:** Vecht je door 24 stages in de cel.
 * **d20 Initiative & Turn-based:** Bij de start gooit iedereen een d20 voor de beurtvolgorde.
-* **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Fout antwoord? Dat kost je actie.
+* **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Iedere vraag heeft 15 seconden, ongeacht het gekozen niveau. Een fout antwoord of time-out kost ATP en laat de move mislukken; je krijgt wel een Membraan Schild tegen de eerstvolgende vijandelijke aanval.
 * **Crafting & Routes:** Kies je route, verzamel drops en craft armor via je *Stofwisseling Inventaris*.
 
 ---
