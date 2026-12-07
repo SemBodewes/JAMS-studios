@@ -97,7 +97,12 @@ Het project is verdeeld over twee repositories om de documentatie/website en de 
 # Cellular Legends
 
 ## Klantwens
-*(Afgerond in Issue D door Chef Marketing `@Kaksoie` — vul hier de gekozen klant in en wat deze met het product wil kunnen doen, bijv. leerlingen spelenderwijs biologie laten oefenen in de klas).*
+Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merkt dat leerlingen celbiologie en de werking van celorganellen (zoals macrofagen, enzymen, ribosomen en chromosomen) uit een tekstboek vaak abstract en saai vinden.
+
+**Wat wil de klant kunnen doen?**
+* **Gratis en direct in de browser spelen:** Leerlingen en docenten willen de game zonder installatie of betaalmuur kunnen opstarten op hun laptop tijdens de les of thuis *(mogelijk gemaakt door ons advertentiemodel)*.
+* **Actief lesstof oefenen tijdens het gamen:** De klant wil dat leerlingen spelenderwijs biologievragen beantwoorden om hun aanvallen in het spel te versterken, zodat kennis direct beloond wordt.
+* **Samenwerken in groepjes (co-op):** De docent wil dat leerlingen in kleine squads (1–4 spelers) kunnen samenwerken waarbij elke leerling een eigen biologische rol/klasse kiest om samen stages en eindbazen te verslaan.
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
