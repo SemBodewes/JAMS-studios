@@ -42,7 +42,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | :--- | :--- | :---: | :---: | :--- |
 | **De Macrofaag** | Tank | 160 | 80 | Witte bloedcel. Trekt aanvallen aan en vangt minder schade op. |
 | **Het Enzym** | Mage | 90 | 120 | Katalyseert reacties. Zeer hoge schade en sterke AOE-spells. |
-| **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. Genereert ATP en healt teamleden. |
+| **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. In de game ondersteunt deze klasse het team met healing en ATP-aanvulling. |
 | **Het Chromosoom** | DPS | 100 | 100 | Drager van DNA. Krachtige basisaanvallen en hoge schade. |
 
 ---
