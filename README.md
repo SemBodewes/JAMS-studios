@@ -108,7 +108,7 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 - [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
 - [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9)
 - [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11)
-- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/NUMMER-M) *(Link volgt nog)*
+- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/12)
 
 ## Zo gebruik je het
 1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(de allereerste keer laden kan 30–60 seconden duren omdat de gratis Render-server dan opstart)*.
