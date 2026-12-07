@@ -60,28 +60,28 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 👥 Het Team — J.A.M.S.
 
-| Naam                   | Rol            | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
-| :--------------------- | :------------- | :-------------------- | :--------------------------- |
-| Sem Bodewes            | Manager        | @SemBodewes           | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
-| Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
-| Michael van der Leeden | Chef Product   | @Michael-fioretti     | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
-| Jurre Stoop            | Chef Kwaliteit | @Ukkepuk20000         | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
+| Teamlid | Rol | Verantwoordelijkheden (SE 2) |
+| :--- | :--- | :--- |
+| Sem | Manager | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
+| Adam | Chef Marketing | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
+| Michael | Chef Product | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
+| Jurre | Chef Kwaliteit | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
 
 ---
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & voortgang **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.  
-> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**) en uit Fase 2: ✅ **E (Integratie)**, ✅ **F (Eerste versie)** en ✅ **H (Eerste tests)**.  
-> * **Actieve issues:** 🔄 **G (Klantproef)** en 🔄 **J (Klantwaarde)** door Marketing (`@Kaksoie`), en 🔄 **I (Verbetering)** door Product (`@Michael-fioretti`, faseverantwoordelijke Fase 3 & hoofdissue).  
-> * **Hierna op te pakken in Fase 3:** ⏳ **K (Hertests)** door Kwaliteit (`@Ukkepuk20000`) en ⏳ **L (Eindcontrole)** door Manager (`@SemBodewes`).
+> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & voortgang **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.
+> * **Afgerond:** Fase 1 (**A–D**) en uit Fase 2: **E (Integratie)**, **F (Eerste versie)** en **H (Eerste tests)**.
+> * **Actieve issues:** **G (Klantproef)** en **J (Klantwaarde)** door Marketing; **I (Verbetering)** door Product.
+> * **Hierna op te pakken:** **K (Hertests)** door Kwaliteit en **L (Eindcontrole)** door Manager.
 
-| Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
+| Fase | Status | Deadline | Manager | Product | Kwaliteit | Marketing |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
-| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Klantproef |
-| **3. Leg het werk vast** | 🟡 **Bezig** | **9 december (16:00)** | ⏳ L: Eindcontrole | 🔄 **I: Verbetering** *(faseverantw.)* | ⏳ K: Hertests | 🔄 J: Klantwaarde |
-| **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
+| **1. Kies en ontwerp** | Afgerond | **1 december** | A: Knelpunt | B: Functieontwerp | C: Testplan | D: Klantvraag & ontwerp |
+| **2. Bouw en test** | Afronding | **4 december** | E: Integratie | F: Eerste versie | H: Eerste tests | G: Klantproef |
+| **3. Leg het werk vast** | Bezig | **9 december (16:00)** | L: Eindcontrole | I: Verbetering | K: Hertests | J: Klantwaarde |
+| **4. Mondeling** | Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | M: Test uitleggen | O: Klantkeuze |
 
 ---
 
@@ -89,10 +89,10 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 Het project is verdeeld over twee repositories om de documentatie/website en de live game-servers overzichtelijk te scheiden. Alle voortgang, issues en fase-opdrachten worden bijgehouden via **GitHub Issues** in deze hoofd-repository.
 
 **Belangrijke bestanden in deze repository:**
-* `README.md` *(Manager — `@SemBodewes`)* — Projectoverzicht, klantwens, speluitleg, verdienmodel en SE 2 planning.
-* `index.html` *(Chef Marketing — `@Kaksoie`)* — De live studiowebsite en landingspagina.
-* `app.js` *(Chef Product — `@Michael-fioretti`)* — De interactieve JavaScript-functionaliteiten.
-* `tests.js` *(Chef Kwaliteit — `@Ukkepuk20000`)* — Testscripts en kwaliteitscontroles.
+* `README.md` *(Manager — `Manager`)* — Projectoverzicht, klantwens, speluitleg, verdienmodel en SE 2 planning.
+* `index.html` *(Chef Marketing — `Marketing`)* — De live studiowebsite en landingspagina.
+* `app.js` *(Chef Product — `Product`)* — De interactieve JavaScript-functionaliteiten.
+* `tests.js` *(Chef Kwaliteit — `Kwaliteit`)* — Testscripts en kwaliteitscontroles.
 
 ---
 
