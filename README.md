@@ -61,7 +61,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | Naam                   | Rol            | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
 | :--------------------- | :------------- | :-------------------- | :--------------------------- |
 | Sem Bodewes            | Manager        | @SemBodewes           | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
-| Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
+| Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), gebruikersproef, klantwaarde & `index.html` |
 | Michael van der Leeden | Chef Product   | @Michael-fioretti     | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
 | Jurre Stoop            | Chef Kwaliteit | @Ukkepuk20000         | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
 
@@ -69,17 +69,17 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & voortgang **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.  
-> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**), uit Fase 2: ✅ **E (Integratie)**, ✅ **F (Eerste versie)**, ✅ **H (Eerste tests)**, en uit Fase 3: ✅ **I (Verbetering)** door Product (`@Michael-fioretti`, faseverantwoordelijke Fase 3).  
-> * **Actieve issues:** 🔄 **G (Klantproef)** en 🔄 **J (Klantwaarde)** door Marketing (`@Kaksoie`), en 🔄 **K (Hertests)** door Kwaliteit (`@Ukkepuk20000`).  
-> * **Hierna op te pakken in Fase 3:** ⏳ **L (Eindcontrole)** door Manager (`@SemBodewes`).
+> 📍 **Huidige stap:** Uitvoering **Fase 4 (Mondeling)** *(10 t/m 17 december)* & afronding laatste openstaande marketing-onderdelen uit **Fase 2 & 3**.  
+> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**), uit Fase 2: ✅ **E (Integratie)**, ✅ **F (Eerste versie)**, ✅ **H (Eerste tests)**, en uit Fase 3: ✅ **I (Verbetering)**, ✅ **K (Hertests)** en ✅ **L (Eindcontrole)**.  
+> * **Actieve issues (Fase 4 — Mondeling):** 🔄 **M (Test uitleggen)** door Kwaliteit (`@Ukkepuk20000`, faseverantwoordelijke & hoofdissue), 🔄 **N (Regel uitleggen)** door Product (`@Michael-fioretti`), 🔄 **O (Klantkeuze)** door Marketing (`@Kaksoie`) en 🔄 **P (Samenwerking)** door Manager (`@SemBodewes`).  
+> * **Nog openstaand van Marketing:** 🔄 **G (Gebruikersproef)** en 🔄 **J (Klantwaarde)** door Marketing (`@Kaksoie`).
 
 | Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
-| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Klantproef |
-| **3. Leg het werk vast** | 🟡 **Bezig** | **9 december (16:00)** | ⏳ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | 🔄 K: Hertests | 🔄 J: Klantwaarde |
-| **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
+| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Gebruikersproef |
+| **3. Leg het werk vast** | 🟡 **Afronding** | **9 december (16:00)** | ✅ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | ✅ K: Hertests | 🔄 J: Klantwaarde |
+| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | 🔄 P: Samenwerking | 🔄 N: Regel uitleggen | 🔄 **M: Test uitleggen** *(faseverantw.)* | 🔄 O: Klantkeuze |
 
 ---
 
