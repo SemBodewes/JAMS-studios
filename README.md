@@ -25,7 +25,7 @@ Om de onderzoeksvraag *"Hoe verdien je geld met informatica?"* te beantwoorden, 
 
 ## 🚀 Game starten & Samen spelen (Multiplayer)
 
-Voor de **Squad Multiplayer** draait er een server op de achtergrond. Omdat we de gratis versie van Render gebruiken, kan deze server in slaapstand staan. Zodra de host de link opent, wordt de server automatisch wakker. **Let op:** hierdoor kan het de allereerste keer 30 tot 60 seconden duren voordat de game laadt.
+Voor de **Squad Multiplayer** draait er een Node.js-server met SQLite-database op de achtergrond. Omdat we de gratis versie van Render gebruiken, kan deze server in slaapstand staan. Zodra de host de link opent, wordt de server automatisch wakker. **Let op:** hierdoor kan het de allereerste keer 30 tot 60 seconden duren voordat de game laadt.
 
 **Hoe speel je samen?**
 1. **Host een game:** Eén speler (de host) gaat naar [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) en klikt op **Maak een squad**.
@@ -42,57 +42,55 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | :--- | :--- | :---: | :---: | :--- |
 | **De Macrofaag** | Tank | 160 | 80 | Witte bloedcel. Trekt aanvallen aan en vangt minder schade op. |
 | **Het Enzym** | Mage | 90 | 120 | Katalyseert reacties. Zeer hoge schade en sterke AOE-spells. |
-| **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. In de game ondersteunt deze klasse het team met healing en ATP-aanvulling. |
+| **Het Ribosoom** | Healer | 110 | 140 | De eiwitfabriek. Genereert ATP en healt teamleden. |
 | **Het Chromosoom** | DPS | 100 | 100 | Drager van DNA. Krachtige basisaanvallen en hoge schade. |
-
-**Biologische nuance:** deze vier namen zijn in de game gekozen als RPG-klassen, maar zijn biologisch niet vier gelijksoortige onderdelen van een cel. Een macrofaag is een celtype, een enzym is een biologische katalysator (meestal een eiwit), een ribosoom is een celstructuur die eiwitten maakt en een chromosoom is DNA met bijbehorende eiwitten. De game gebruikt ze als verschillende speelrollen, niet als een letterlijke biologische indeling.
 
 ---
 
 ## 🎮 Spelmechanieken
-* **Solo & Squad Multiplayer (1–4 spelers):** Speel alleen of met vrienden.
-* **24 Stages & Boss-gevechten:** Vecht je door 24 stages in de cel.
-* **d20 Initiative & Turn-based:** Bij de start gooit iedereen een d20 voor de beurtvolgorde.
-* **Biologie-vragen:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen. Iedere vraag heeft 15 seconden, ongeacht het gekozen niveau. Een fout antwoord of time-out kost ATP en laat de move mislukken; je krijgt wel een Membraan Schild tegen de eerstvolgende vijandelijke aanval.
-* **Crafting & Routes:** Kies je route, verzamel drops en craft armor via je *Stofwisseling Inventaris*.
+* **Solo & Squad Multiplayer (1–4 spelers):** Speel alleen of samen op een gedeeld slagveld door 24 stages en boss-gevechten.
+* **Combat, Targeting & Revive:** Turn-based gevechten met **d20-initiative**, duidelijke HP- en ATP/Mana-balken voor zowel spelers als vijanden, automatische doelwitselectie als er maar één vijand is, AOE-aanvallen die meerdere vijanden raken, en de mogelijkheid om teamgenoten te **reviven voor 30 coins** (met servervalidatie).
+* **Biologie-vragen & Combat-instructies:** Versterk je aanvallen door vragen te beantwoorden over cellen en enzymen, ondersteund door duidelijke combat-instructies in het spel.
+* **Inventory, Shop, Quests & Crafting:** Verzamel coins, voltooi quests, kies je route en bezoek het ATP-rustgebied. In de vernieuwde **Shop** en **Stofwisseling Inventaris** vind je overzichtelijke categorieën en een live **character- en equipment-preview**.
+* **Instellingen & Toegankelijkheid:** Via het **Settings-menu** schakel je tussen **Dark mode en Light mode**, stel je het volume in (0–100% of audio aan/uit) en kun je kiezen voor **Minder animaties**. Alle voorkeuren worden automatisch opgeslagen in de browser (`localStorage`).
 
 ---
 
 ## 👥 Het Team — J.A.M.S.
 
-| Teamlid | Rol | Verantwoordelijkheden (SE 2) |
-| :--- | :--- | :--- |
-| Sem | Manager | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
-| Adam | Chef Marketing | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
-| Michael | Chef Product | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
-| Jurre | Chef Kwaliteit | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
+| Naam                   | Rol            | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
+| :--------------------- | :------------- | :-------------------- | :--------------------------- |
+| Sem Bodewes            | Manager        | @SemBodewes           | Knelpunt, integratie (faseverantwoordelijke), eindcontrole, planning & `README.md` |
+| Adam Mul               | Chef Marketing | @Kaksoie              | Klantvraag & ontwerp (faseverantwoordelijke), klantproef, klantwaarde & `index.html` |
+| Michael van der Leeden | Chef Product   | @Michael-fioretti     | Functieontwerp, eerste versie, verbetering (faseverantwoordelijke), `app.js` & Render-repo |
+| Jurre Stoop            | Chef Kwaliteit | @Ukkepuk20000         | Testplan, eerste tests, hertests, uitleg (faseverantwoordelijke) & `tests.js` |
 
 ---
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & voortgang **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.
-> * **Afgerond:** Fase 1 (**A–D**) en uit Fase 2: **E (Integratie)**, **F (Eerste versie)** en **H (Eerste tests)**.
-> * **Actieve issues:** **G (Klantproef)** en **J (Klantwaarde)** door Marketing; **I (Verbetering)** door Product.
-> * **Hierna op te pakken:** **K (Hertests)** door Kwaliteit en **L (Eindcontrole)** door Manager.
+> 📍 **Huidige stap:** Afronding **Fase 2 (Bouw en test)** *(deadline: 4 december)* & voortgang **Fase 3 (Leg het werk vast)** *(deadline: 9 december, 16:00)*.  
+> * **Afgerond:** ✅ Volledige Fase 1 (**A**, **B**, **C**, **D**), uit Fase 2: ✅ **E (Integratie)**, ✅ **F (Eerste versie)**, ✅ **H (Eerste tests)**, en uit Fase 3: ✅ **I (Verbetering)** door Product (`@Michael-fioretti`, faseverantwoordelijke Fase 3).  
+> * **Actieve issues:** 🔄 **G (Klantproef)** en 🔄 **J (Klantwaarde)** door Marketing (`@Kaksoie`), en 🔄 **K (Hertests)** door Kwaliteit (`@Ukkepuk20000`).  
+> * **Hierna op te pakken in Fase 3:** ⏳ **L (Eindcontrole)** door Manager (`@SemBodewes`).
 
-| Fase | Status | Deadline | Manager | Product | Kwaliteit | Marketing |
+| Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1. Kies en ontwerp** | Afgerond | **1 december** | A: Knelpunt | B: Functieontwerp | C: Testplan | D: Klantvraag & ontwerp |
-| **2. Bouw en test** | Afronding | **4 december** | E: Integratie | F: Eerste versie | H: Eerste tests | G: Klantproef |
-| **3. Leg het werk vast** | Bezig | **9 december (16:00)** | L: Eindcontrole | I: Verbetering | K: Hertests | J: Klantwaarde |
-| **4. Mondeling** | Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | M: Test uitleggen | O: Klantkeuze |
+| **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
+| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Klantproef |
+| **3. Leg het werk vast** | 🟡 **Bezig** | **9 december (16:00)** | ⏳ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | 🔄 K: Hertests | 🔄 J: Klantwaarde |
+| **4. Mondeling** | ⚪ Gepland | **10 t/m 17 december** | P: Samenwerking | N: Regel uitleggen | **M: Test uitleggen** *(faseverantw.)* | O: Klantkeuze |
 
 ---
 
 ## 🛠️ Bestandsstructuur & Werkwijze
-Het project is verdeeld over twee repositories om de documentatie/website en de live game-servers overzichtelijk te scheiden. Alle voortgang, issues en fase-opdrachten worden bijgehouden via **GitHub Issues** in deze hoofd-repository.
+Het project is verdeeld over twee repositories om de documentatie/website en de live game-servers overzichtelijk te scheiden. Wijzigingen op de `main`-branch van de game-repository worden automatisch gedeployed naar Render, waar een **Node.js-server met SQLite** de multiplayer-squads en spelvalidatie afhandelt. Alle voortgang en fase-opdrachten worden bijgehouden via **GitHub Issues** in deze hoofd-repository.
 
 **Belangrijke bestanden in deze repository:**
-* `README.md` *(Manager — `Manager`)* — Projectoverzicht, klantwens, speluitleg, verdienmodel en SE 2 planning.
-* `index.html` *(Chef Marketing — `Marketing`)* — De live studiowebsite en landingspagina.
-* `app.js` *(Chef Product — `Product`)* — De interactieve JavaScript-functionaliteiten.
-* `tests.js` *(Chef Kwaliteit — `Kwaliteit`)* — Testscripts en kwaliteitscontroles.
+* `README.md` *(Manager — `@SemBodewes`)* — Projectoverzicht, klantwens, speluitleg, verdienmodel en SE 2 planning.
+* `index.html` *(Chef Marketing — `@Kaksoie`)* — De live studiowebsite en landingspagina.
+* `app.js` *(Chef Product — `@Michael-fioretti`)* — De interactieve JavaScript-functionaliteiten.
+* `tests.js` *(Chef Kwaliteit — `@Ukkepuk20000`)* — Testscripts en kwaliteitscontroles.
 
 ---
 
@@ -114,9 +112,9 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 
 ## Zo gebruik je het
 1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(de allereerste keer laden kan 30–60 seconden duren omdat de gratis Render-server dan opstart)*.
-2. **Solo of Multiplayer:** Kies in het startscherm om alleen te spelen, of klik op **Maak een squad** om een multiplayer-lobby aan te maken.
-3. **Nodig teamgenoten uit:** Kopieer de gegenereerde **invite-link** en stuur deze naar maximaal 3 andere spelers *(losse lobby-codes werken op dit moment niet, gebruik direct de link)*.
-4. **Kies je cel-klasse & speel:** Iedere speler kiest een unieke biologische klasse (Macrofaag, Enzym, Ribosoom of Chromosoom). Start het gevecht, gooi een d20 voor de beurtvolgorde en beantwoord biologievragen om je aanvallen te versterken.
+2. **Pas je instellingen aan (optioneel):** Open het **Settings-menu** voor Dark/Light mode, geluidsniveau of minder animaties.
+3. **Solo of Multiplayer:** Kies om alleen te spelen, of klik op **Maak een squad** en deel de gegenereerde **invite-link** met maximaal 3 teamgenoten.
+4. **Kies je cel-klasse & speel:** Kies elk een unieke klasse (Macrofaag, Enzym, Ribosoom of Chromosoom), gooi een d20 voor de beurtvolgorde, beantwoord biologievragen voor sterkere aanvallen en gebruik je coins in de shop of om teamgenoten te reviven.
 
 ## Code en demo
 - [Broncode (Project, Website & Issues)](https://github.com/SemBodewes/JAMS-studios)
