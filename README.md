@@ -5,7 +5,7 @@
 
 ### 🔗 Belangrijke Links
 * 🎮 **Speel direct in je browser (Verbeterde versie):** [Cellular Legends via Render](https://cellular-legends.onrender.com/) *(Let op: eerste keer laden duurt 30–60 sec i.v.m. Render Free)*
-* 🌐 **Onze studiowebsite:** [JAMS Studio Website](https://sembodewes.github.io/JAMS-studios/)
+* 🌐 **Onze studiowebsite (geüpdatet):** [JAMS Studio Website](https://sembodewes.github.io/JAMS-studios/) *(bijgewerkt met directe Render-demolink, opstarttijd-uitleg en zonder volledige achternamen)*
 * 📁 **Game Repository (Backend & Gamecode):** [Michael-fioretti/cellular-legends](https://github.com/Michael-fioretti/cellular-legends)
 
 ---
@@ -71,7 +71,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | Voornaam | Rol | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
 | :--- | :--- | :--- | :--- |
 | Sem | Manager | [@SemBodewes](https://github.com/SemBodewes) | Knelpunt (A), integratie (E, faseverantw.), eindcontrole (L), planning & `README.md` |
-| Adam | Chef Marketing | [@Kaksoie](https://github.com/Kaksoie) | Klantvraag & ontwerp (D, faseverantw.), gebruikersproef (G), klantwaarde (J) & `index.html` |
+| Adam | Chef Marketing | [@Kaksoie](https://github.com/Kaksoie) | Klantvraag & ontwerp (D, faseverantw.), gebruikersproef (G), klantwaarde (J) & `index.html` (studiowebsite) |
 | Michael | Chef Product | [@Michael-fioretti](https://github.com/Michael-fioretti) | Functieontwerp (B), eerste versie (F), verbetering (I, faseverantw.), backend/gamecode & Render |
 | Jurre | Chef Kwaliteit | [@Ukkepuk20000](https://github.com/Ukkepuk20000) | Testplan (C), eerste tests (H), hertests (K), uitleg (M, faseverantw.) & `tests.js` |
 
@@ -79,20 +79,20 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 📅 SE 2 Planning & Huidige Status
 
-> 📍 **Huidige stap:** Laatste controle & inleveren **Fase 3** *(deadline: 9 december, 16:00)* en voorbereiding **Fase 4 (Mondeling)** *(10 t/m 17 december)*.
+> 📍 **Huidige stap:** **Fase 1 t/m 3 afgerond & ingeleverd** *(studiowebsite geüpdatet; G, J en M afgerond)* — nu afronding **Fase 4 (Mondeling)** *(10 t/m 17 december)*.
 
 | Fase | Status | Deadline | Manager (@SemBodewes) | Product (@Michael-fioretti) | Kwaliteit (@Ukkepuk20000) | Marketing (@Kaksoie) |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
-| **2. Bouw en test** | 🟡 **Afronding** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | 🔄 G: Gebruikersproef |
-| **3. Leg het werk vast** | 🟡 **Afronding** | **9 december (16:00)** | ✅ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | ✅ K: Hertests | 🔄 J: Klantwaarde |
-| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | 🔄 P: Samenwerking | 🔄 N: Regel uitleggen | 🔄 **M: Test uitleggen** *(faseverantw.)* | 🔄 O: Klantkeuze |
+| **2. Bouw en test** | ✅ **Afgerond** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | ✅ G: Gebruikersproef |
+| **3. Leg het werk vast** | ✅ **Afgerond** | **9 december (16:00)** | ✅ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | ✅ K: Hertests | ✅ J: Klantwaarde |
+| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | 🔄 P: Samenwerking | 🔄 N: Regel uitleggen | ✅ **M: Test uitleggen** *(faseverantw.)* | 🔄 O: Klantkeuze |
 
 ---
 
 ## 🛠️ Bestandsstructuur & Techniek
 Het project is verdeeld over twee repositories:
-1. **`SemBodewes/JAMS-studios` (Project, Website & Issues):** Bevat de teamdocumentatie, GitHub Issues en de studiowebsite (`index.html`, `app.js`, `tests.js`).
+1. **`SemBodewes/JAMS-studios` (Project, Website & Issues):** Bevat de teamdocumentatie, GitHub Issues en de **geüpdatete studiowebsite** (`index.html`, `app.js`, `tests.js` — bijgewerkt met directe Render-link, opstarttijd-melding en zonder volledige achternamen).
 2. **`Michael-fioretti/cellular-legends` (Live Game & Backend):** Bevat de volledige game en servercode (commit `f0a3781`, 37/37 geautomatiseerde tests geslaagd).
    * **`server.cjs`:** Node.js-server die multiplayer-squads, winkelaankopen en revives valideert en opslaat in de SQLite-database (tabel `squads`, opgeslagen als JSON-record per squad).
    * **Client-side (`localStorage`):** Bewaart solo-voortgang en toegankelijkheidsinstellingen (thema, volume, animaties).
@@ -110,10 +110,10 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 * **Samenwerken in groepjes (co-op):** De docent wil dat leerlingen in kleine squads (1–4 spelers) kunnen samenwerken waarbij elke leerling een eigen biologische rol/klasse kiest om samen stages en eindbazen te verslaan.
 
 ## Hoofdissues
-- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
-- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9)
-- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11)
-- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/12)
+- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8) *(incl. B en J)*
+- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9) *(incl. F, G en H)*
+- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11) *(incl. J en K)*
+- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/12) *(M afgerond; rolbijdrages N, O en P voor mondeling)*
 
 ## Zo gebruik je het
 1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(eerste keer laden kan 30–60 seconden duren omdat de gratis Render-server opstart)*.
@@ -125,4 +125,4 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 - [Broncode (Project, Website & Issues)](https://github.com/SemBodewes/JAMS-studios)
 - [Broncode (Game Backend & Server)](https://github.com/Michael-fioretti/cellular-legends)
 - [Open de demo (Live Game via Render)](https://cellular-legends.onrender.com/)
-- [Open de studiowebsite (GitHub Pages)](https://sembodewes.github.io/JAMS-studios/)
+- [Open de studiowebsite — geüpdatet (GitHub Pages)](https://sembodewes.github.io/JAMS-studios/)
