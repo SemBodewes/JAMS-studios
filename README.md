@@ -73,7 +73,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | Sem | Manager | [@SemBodewes](https://github.com/SemBodewes) | Knelpunt (A), integratie (E, faseverantw.), eindcontrole (L), samenwerking (P), planning & `README.md` |
 | Adam | Chef Marketing | [@Kaksoie](https://github.com/Kaksoie) | Klantvraag & ontwerp (D, faseverantw.), gebruikersproef (G), klantwaarde (J), klantkeuze (O) & `index.html` (studiowebsite) |
 | Michael | Chef Product | [@Michael-fioretti](https://github.com/Michael-fioretti) | Functieontwerp (B), eerste versie (F), verbetering (I, faseverantw.), regel uitleggen (N), backend/gamecode & Render |
-| Jurre | Chef Kwaliteit | [@Ukkepuk20000](https://github.com/Ukkepuk20000) | Testplan (C), eerste tests (H), hertests (K), uitleg (M, faseverantw.) & `tests.js` |
+| Jurre | Chef Kwaliteit | [@Ukkepuk20000](https://github.com/Ukkepuk20000) | Testplan (C), eerste tests (H), hertests (K), uitleg (M, faseverantw.) & geautomatiseerde tests in de game-repository |
 
 ---
 
@@ -92,9 +92,11 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 ## 🛠️ Bestandsstructuur & Techniek
 Het project is verdeeld over twee repositories:
-1. **`SemBodewes/JAMS-studios` (Project, Website & Issues):** Bevat de teamdocumentatie, GitHub Issues en de **geüpdatete studiowebsite** (`index.html`, `app.js`, `tests.js` — bijgewerkt met directe Render-link, opstarttijd-melding en zonder volledige achternamen).
+1. **`SemBodewes/JAMS-studios` (Project, Website & Issues):** Bevat de teamdocumentatie, GitHub Issues en de studiowebsite (`index.html`, `app.js` en media). De geautomatiseerde Node.js-tests staan niet in deze repository maar in `Michael-fioretti/cellular-legends/tests/`.
 2. **`Michael-fioretti/cellular-legends` (Live Game & Backend):** Bevat de volledige game en servercode (commit `f0a3781`, 37/37 geautomatiseerde tests geslaagd).
-   * **`server.cjs`:** Node.js-server die multiplayer-squads, winkelaankopen en revives valideert en opslaat in de SQLite-database (tabel `squads`, opgeslagen als JSON-record per squad).
+   * **`server.cjs`:** [Node.js-server](https://github.com/Michael-fioretti/cellular-legends/blob/main/server.cjs) die multiplayer-squads, winkelaankopen en revives valideert en opslaat in de SQLite-database (tabel `squads`, opgeslagen als JSON-record per squad).
+   * **Installatie:** [package.json](https://github.com/Michael-fioretti/cellular-legends/blob/main/package.json) vereist Node.js 24 of hoger. Voer in de game-repository `npm install` uit en daarna `npm start` om de server te starten.
+   * **Automatische tests:** Voer `npm test` uit. De tests staan in [tests/](https://github.com/Michael-fioretti/cellular-legends/tree/main/tests): [combat](https://github.com/Michael-fioretti/cellular-legends/blob/main/tests/combat.test.cjs), [economy](https://github.com/Michael-fioretti/cellular-legends/blob/main/tests/economy.test.cjs) en [multiplayer](https://github.com/Michael-fioretti/cellular-legends/blob/main/tests/multiplayer.test.cjs). De eerder gerapporteerde 37/37-tests horen bij gamecommit [f0a3781](https://github.com/Michael-fioretti/cellular-legends/commit/f0a3781e18a81a4da0ca444a8538eae2ef6b89e7).
    * **Client-side (`localStorage`):** Bewaart solo-voortgang en toegankelijkheidsinstellingen (thema, volume, animaties).
 
 ---
@@ -126,3 +128,14 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 - [Broncode (Game Backend & Server)](https://github.com/Michael-fioretti/cellular-legends)
 - [Open de demo (Live Game via Render)](https://cellular-legends.onrender.com/)
 - [Open de studiowebsite — geüpdatet (GitHub Pages)](https://sembodewes.github.io/JAMS-studios/)
+
+
+## SE2-bewijs: rolbijdragen en tests
+
+De rolbijdragen zijn per hoofdissue terug te vinden:
+- **D — klantvraag en ontwerp:** [issue #8](https://github.com/SemBodewes/JAMS-studios/issues/8), inclusief [B: vergelijking van twee haalbare oplossingen](https://github.com/SemBodewes/JAMS-studios/issues/8#issuecomment-7546192462) en [J: klantwaarde, verdienmodel en aannames](https://github.com/SemBodewes/JAMS-studios/issues/8#issuecomment-7554949792).
+- **E — eerste versie en tests:** [issue #9](https://github.com/SemBodewes/JAMS-studios/issues/9), inclusief [F: eerste versie (bronbestand)](https://github.com/SemBodewes/JAMS-studios/issues/9#issuecomment-7378670845) en [H: eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9#issuecomment-7554948659).
+- **I — verbeterde versie en hertests:** [issue #11](https://github.com/SemBodewes/JAMS-studios/issues/11), inclusief [K: vergelijking van H en K en backendtestbewijs](https://github.com/SemBodewes/JAMS-studios/issues/11#issuecomment-7546287181).
+- **M — mondelinge uitleg en samenwerking:** [issue #12](https://github.com/SemBodewes/JAMS-studios/issues/12).
+
+**Let op over de demo's:** de verbeterde versie is direct te openen via [de live game](https://cellular-legends.onrender.com/). De eerste versie F is momenteel als HTML-bestand aan issue #9 toegevoegd; dat is bronbestand/bewijs, geen afzonderlijke gehoste demolink. Voor een echte vergelijking in de browser moet F nog apart worden gepubliceerd.
