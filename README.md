@@ -70,9 +70,9 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 
 | Voornaam | Rol | GitHub-gebruikersnaam | Verantwoordelijkheden (SE 2) |
 | :--- | :--- | :--- | :--- |
-| Sem | Manager | [@SemBodewes](https://github.com/SemBodewes) | Knelpunt (A), integratie (E, faseverantw.), eindcontrole (L), planning & `README.md` |
-| Adam | Chef Marketing | [@Kaksoie](https://github.com/Kaksoie) | Klantvraag & ontwerp (D, faseverantw.), gebruikersproef (G), klantwaarde (J) & `index.html` (studiowebsite) |
-| Michael | Chef Product | [@Michael-fioretti](https://github.com/Michael-fioretti) | Functieontwerp (B), eerste versie (F), verbetering (I, faseverantw.), backend/gamecode & Render |
+| Sem | Manager | [@SemBodewes](https://github.com/SemBodewes) | Knelpunt (A), integratie (E, faseverantw.), eindcontrole (L), samenwerking (P), planning & `README.md` |
+| Adam | Chef Marketing | [@Kaksoie](https://github.com/Kaksoie) | Klantvraag & ontwerp (D, faseverantw.), gebruikersproef (G), klantwaarde (J), klantkeuze (O) & `index.html` (studiowebsite) |
+| Michael | Chef Product | [@Michael-fioretti](https://github.com/Michael-fioretti) | Functieontwerp (B), eerste versie (F), verbetering (I, faseverantw.), regel uitleggen (N), backend/gamecode & Render |
 | Jurre | Chef Kwaliteit | [@Ukkepuk20000](https://github.com/Ukkepuk20000) | Testplan (C), eerste tests (H), hertests (K), uitleg (M, faseverantw.) & `tests.js` |
 
 ---
@@ -86,7 +86,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
 | **2. Bouw en test** | ✅ **Afgerond** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | ✅ G: Gebruikersproef |
 | **3. Leg het werk vast** | ✅ **Afgerond** | **9 december (16:00)** | ✅ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | ✅ K: Hertests | ✅ J: Klantwaarde |
-| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | 🔄 P: Samenwerking | 🔄 N: Regel uitleggen | ✅ **M: Test uitleggen** *(faseverantw.)* | 🔄 O: Klantkeuze |
+| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | ✅ P: Samenwerking | 🔄 N: Regel uitleggen | ✅ **M: Test uitleggen** *(faseverantw.)* | ✅ O: Klantkeuze |
 
 ---
 
@@ -110,10 +110,10 @@ Onze klant is een **biologiedocent op de middelbare school (havo/vwo)** die merk
 * **Samenwerken in groepjes (co-op):** De docent wil dat leerlingen in kleine squads (1–4 spelers) kunnen samenwerken waarbij elke leerling een eigen biologische rol/klasse kiest om samen stages en eindbazen te verslaan.
 
 ## Hoofdissues
-- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8) *(incl. B en J)*
-- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9) *(incl. F, G en H)*
-- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11) *(incl. J en K)*
-- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/12) *(M afgerond; rolbijdrages N, O en P voor mondeling)*
+- [D) Klantvraag en ontwerp](https://github.com/SemBodewes/JAMS-studios/issues/8)
+- [E) Bouw en eerste tests](https://github.com/SemBodewes/JAMS-studios/issues/9) 
+- [I) Verbetering en hertests](https://github.com/SemBodewes/JAMS-studios/issues/11) 
+- [M) Uitleg en samenwerking](https://github.com/SemBodewes/JAMS-studios/issues/12) 
 
 ## Zo gebruik je het
 1. **Start de game:** Open [https://cellular-legends.onrender.com/](https://cellular-legends.onrender.com/) in je browser *(eerste keer laden kan 30–60 seconden duren omdat de gratis Render-server opstart)*.
