@@ -43,6 +43,7 @@
                 </div>
                 <div class="flex items-center gap-4 sm:gap-6">
                     <a href="#game" class="text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 font-medium transition-colors text-sm sm:text-base">Onze Game</a>
+                    <a href="#gameplay-video" class="text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 font-medium transition-colors text-sm sm:text-base">Video</a>
                     <a href="#features" class="text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 font-medium transition-colors text-sm sm:text-base">Gameplay</a>
                     <a href="#over-ons" class="text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 font-medium transition-colors text-sm sm:text-base hidden sm:inline">Over Ons</a>
                     
@@ -77,6 +78,14 @@
                 <a href="#game" class="inline-flex items-center justify-center px-8 py-3 border border-slate-300 dark:border-slate-700 text-base font-medium rounded-full text-slate-900 dark:text-white bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
                     Ontdek onze projecten
                     <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Game Spotlight Sectie -->
+        <section id="game" class="py-20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
                     <!-- Live UI Preview van de Game (Nieuwe v3 Verkenning Screen) -->
                     <div class="w-full lg:w-1/2">
                         <div class="rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700/80 bg-[#050814] shadow-xl dark:shadow-[0_0_40px_rgba(14,165,233,0.2)] transform hover:scale-[1.01] transition-all duration-300 select-none text-left font-sans">
@@ -285,14 +294,36 @@
 
                 <!-- Video Container -->
                 <div class="rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700/80 bg-[#050814] shadow-2xl dark:shadow-[0_0_40px_rgba(14,165,233,0.18)]">
-                    <video controls playsinline preload="metadata" class="w-full aspect-video bg-black">
-                        <!-- Plaats jouw videobestand als 'gameplay.mp4' in dezelfde map als index.html -->
-                        <source src="gameplay.mp4" type="video/mp4">
-                        Je browser ondersteunt de video-tag niet.
-                    </video>
+                    <div class="relative aspect-video bg-black flex items-center justify-center">
+                        <video id="gameplay-player" controls playsinline preload="metadata" class="w-full h-full object-contain">
+                            <!-- Zoekt automatisch naar 'Gameplay cellular legends.mp4' in dezelfde map -->
+                            <source src="Gameplay%20cellular%20legends.mp4" type="video/mp4">
+                            <source src="gameplay.mp4" type="video/mp4">
+                            Je browser ondersteunt de video-tag niet.
+                        </video>
+
+                        <!-- Overlay voor als het lokale bestand niet gevonden kan worden in de online preview -->
+                        <div id="video-fallback-overlay" class="hidden absolute inset-0 bg-[#050814]/95 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center">
+                            <div class="w-16 h-16 rounded-2xl bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-3xl mb-4 shadow-[0_0_25px_rgba(34,211,238,0.3)]">
+                                🎬
+                            </div>
+                            <h3 class="text-white font-bold text-lg sm:text-xl mb-2">Gameplay Video Inladen</h3>
+                            <p class="text-slate-400 text-xs sm:text-sm max-w-md mb-5">
+                                In deze online preview heeft de browser nog geen toegang tot jouw map op je computer. Selecteer <strong class="text-cyan-300">Gameplay cellular legends.mp4</strong> hieronder om hem direct af te spelen!
+                            </p>
+                            <label class="cursor-pointer inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-sm shadow-lg transition-all">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Kies videobestand om af te spelen
+                                <input id="video-file-input" type="file" accept="video/mp4,video/*" class="hidden">
+                            </label>
+                        </div>
+                    </div>
                     <div class="px-5 py-3 bg-slate-900/90 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
                         <span>🎬 <strong class="text-slate-200">Cellular Legends v3</strong> · Officiële Gameplay Showcase</span>
-                        <span>Tip: Sla je schermopname op als <code class="text-cyan-400 bg-slate-950 px-1.5 py-0.5 rounded">gameplay.mp4</code> in je projectmap</span>
+                        <label class="cursor-pointer text-cyan-400 hover:text-cyan-300 font-medium underline">
+                            Andere video kiezen (.mp4)
+                            <input id="video-file-input-bar" type="file" accept="video/mp4,video/*" class="hidden">
+                        </label>
                     </div>
                 </div>
             </div>
@@ -463,6 +494,42 @@
 
     <!-- Koppeling naar het externe JavaScript bestand -->
     <script src="app.js"></script>
+    <script>
+        // Zorgt ervoor dat de video zowel via 'Gameplay cellular legends.mp4' als via een gekozen bestand direct afspeelt
+        document.addEventListener('DOMContentLoaded', () => {
+            const videoPlayer = document.getElementById('gameplay-player');
+            const fallbackOverlay = document.getElementById('video-fallback-overlay');
+            const fileInputs = [
+                document.getElementById('video-file-input'),
+                document.getElementById('video-file-input-bar')
+            ];
+
+            if (videoPlayer) {
+                // Toon de knop alleen als het lokale bestand in deze online omgeving niet gevonden wordt
+                const sources = videoPlayer.querySelectorAll('source');
+                const lastSource = sources[sources.length - 1];
+                if (lastSource && fallbackOverlay) {
+                    lastSource.addEventListener('error', () => {
+                        fallbackOverlay.classList.remove('hidden');
+                    });
+                }
+
+                // Laad gekozen videobestand direct in de speler
+                fileInputs.forEach(input => {
+                    if (!input) return;
+                    input.addEventListener('change', (e) => {
+                        const file = e.target.files && e.target.files[0];
+                        if (file) {
+                            const videoURL = URL.createObjectURL(file);
+                            videoPlayer.src = videoURL;
+                            if (fallbackOverlay) fallbackOverlay.classList.add('hidden');
+                            videoPlayer.play().catch(() => {});
+                        }
+                    });
+                });
+            }
+        });
+    </script>
 
 </body>
 </html>
