@@ -86,7 +86,7 @@ In **Cellular Legends** kiest elke speler een unieke biologische rol. In een mul
 | **1. Kies en ontwerp** | ✅ **Afgerond** | **1 december** | ✅ A: Knelpunt | ✅ B: Functieontwerp | ✅ C: Testplan | ✅ **D: Klantvraag & ontwerp** *(faseverantw.)* |
 | **2. Bouw en test** | ✅ **Afgerond** | **4 december** | ✅ **E: Integratie** *(faseverantw.)* | ✅ F: Eerste versie | ✅ H: Eerste tests | ✅ G: Gebruikersproef |
 | **3. Leg het werk vast** | ✅ **Afgerond** | **9 december (16:00)** | ✅ L: Eindcontrole | ✅ **I: Verbetering** *(faseverantw.)* | ✅ K: Hertests | ✅ J: Klantwaarde |
-| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | ✅ P: Samenwerking | 🔄 N: Regel uitleggen | ✅ **M: Test uitleggen** *(faseverantw.)* | ✅ O: Klantkeuze |
+| **4. Mondeling** | 🟡 **Bezig** | **10 t/m 17 december** | ✅ P: Samenwerking | ✅ N: Regel uitleggen | ✅ **M: Test uitleggen** *(faseverantw.)* | ✅ O: Klantkeuze |
 
 ---
 
